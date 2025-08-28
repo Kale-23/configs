@@ -1,0 +1,174 @@
+{
+    // Positron Specific
+    "workbench.keybindings.rstudioKeybindings": false,
+    // Theme
+    "workbench.colorTheme": "Catppuccin Frappé",
+    "workbench.iconTheme": "catppuccin-frappe",
+    "workbench.editor.highlightModifiedTabs": true,
+    // Editor
+    "editor.fontFamily": "FiraCode Nerd Font Mono",
+    "editor.fontSize": 12,
+    "editor.fontLigatures": true,
+    "editor.rulers": [
+        80,
+        100,
+    ],
+    "window.title": "${activeEditorFull}${separator}${rootName}",
+    "editor.formatOnPaste": true,
+    "editor.formatOnSave": true,
+    "editor.codeActionsOnSave": {},
+    "editor.scrollBeyondLastLine": false,
+    // End of Document Lines
+    "files.insertFinalNewline": true,
+    "editor.renderFinalNewline": "dimmed",
+    "editor.renderWhitespace": "trailing",
+    "files.trimFinalNewlines": true,
+    "files.trimTrailingWhitespace": true,
+    // Extensions
+    "air.executablePath": "~/.local/bin/air",
+    "todo-tree.highlights.useColourScheme": true,
+    "terminal.integrated.fontLigatures.enabled": true,
+    // R Specific
+    "[r]": {
+        "editor.tabSize": 2
+    },
+    "files.exclude": {
+        "**/.Rhistory": true,
+        "**/.Rproj": true,
+    },
+    // Vim Specific
+    "vim.useSystemClipboard": true,
+    "vim.leader": " ",
+    "vim.normalModeKeyBindings": [
+        {
+            // closes current tab
+            "before": [
+                "<leader>",
+                "b",
+                "d"
+            ],
+            "commands": [
+                {
+                    "command": "workbench.action.closeActiveEditor"
+                }
+            ]
+        },
+        {
+            // Split editor horizontal
+            "before": [
+                "<leader>",
+                "|"
+            ],
+            "commands": [
+                "workbench.action.splitEditor"
+            ]
+        },
+        {
+            // Split editor vertical
+            "before": [
+                "<leader>",
+                "-",
+            ],
+            "commands": [
+                {
+                    "command": "workbench.action.splitEditorUp"
+                }
+            ]
+        },
+        //    // Toggle sidebar and focus explorer
+        //        "workbench.action.toggleSidebarVisibility",
+        //        "workbench.files.action.focusFilesExplorer"
+        {
+            // Go to previous method with [m
+            "before": [
+                "[",
+                "m"
+            ],
+            "commands": [
+                "editor.action.previousMethodOrAttributeKeys"
+            ]
+        },
+        {
+            // Go to next method with ]m
+            "before": [
+                "]",
+                "m"
+            ],
+            "commands": [
+                "editor.action.nextMethodOrAttributeKeys"
+            ]
+        },
+        {
+            // Go to next problem/error with ]d
+            "before": [
+                "]",
+                "d"
+            ],
+            "commands": [
+                "editor.action.marker.next"
+            ]
+        },
+        {
+            // Go to previous problem/error with [d
+            "before": [
+                "[",
+                "d"
+            ],
+            "commands": [
+                "editor.action.marker.prev"
+            ]
+        },
+    ],
+    "vim.visualModeKeyBindings": [
+        {
+            // Comment selected lines and exit visual mode with leader+c
+            "before": [
+                "<leader>",
+                "c"
+            ],
+            "commands": [
+                "editor.action.commentLine",
+                "extension.vim_escape"
+            ]
+        },
+        {
+            // Select all occurrences of current selection with leader+a
+            "before": [
+                "<leader>",
+                "a"
+            ],
+            "commands": [
+                "editor.action.selectHighlights"
+            ]
+        },
+    ],
+    "vim.normalModeKeyBindingsNonRecursive": [
+        {
+            "before": [
+                "<leader>",
+                "e"
+            ],
+            "commands": [
+                "workbench.action.toggleSidebarVisibility"
+            ],
+            "when": "sidebarVisible"
+        },
+        {
+            "before": [
+                "<leader>",
+                "e"
+            ],
+            "commands": [
+                "workbench.explorer.fileView.focus"
+            ],
+            "when": "!sidebarVisible"
+        }
+    ],
+    "git.autofetch": true,
+    "positron.assistant.enable": true,
+    "files.associations": {
+        "renv.lock": "json"
+    },
+    "githubPullRequests.createOnPublishBranch": "never",
+    "workbench.editor.empty.hint": "hidden",
+}

@@ -1,0 +1,48 @@
+[
+    {
+        "key": "ctrl+i",
+        "command": "editor.action.reindentlines"
+    },
+    {
+        // "enter": Selects/opens the focused item in any list when not in input mode
+        "key": "enter",
+        "command": "list.select",
+        "when": "listFocus && !inputFocus"
+    },
+    // TMUX like window switching
+    {
+        "key": "ctrl+l",
+        "command": "workbench.action.focusRightGroup"
+    },
+    {
+        // If sidebar is visible and editor has focus, go to Explorer
+        "key": "ctrl+h",
+        "command": "workbench.view.explorer",
+        "when": "editorTextFocus && sidebarVisible"
+    },
+    {
+        // otherwise default
+        "key": "ctrl+h",
+        "command": "workbench.action.focusLeftGroup",
+        "when": "!sidebarVisible && editorTextFocus"
+    },
+    {
+        "key": "ctrl+k",
+        "command": "workbench.action.focusAboveGroup",
+    },
+    {
+        "key": "ctrl+j",
+        "command": "workbench.action.focusBelowGroup",
+    },
+    // scroll tabs
+    {
+        "key": "shift+h",
+        "command": "workbench.action.previousEditor",
+        "when": "editorTextFocus && vim.mode == 'Normal'"
+    },
+    {
+        "key": "shift+l",
+        "command": "workbench.action.nextEditor",
+        "when": "editorTextFocus && vim.mode == 'Normal'"
+    }
+]
